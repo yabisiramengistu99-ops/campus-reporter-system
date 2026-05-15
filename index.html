@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Campus Problem Reporter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Campus Problem Reporter</h1>
+
+    <p>Report campus issues with photo evidence</p>
+
+    <input id="title" type="text" placeholder="Problem title">
+
+    <textarea id="description" placeholder="Describe the problem..."></textarea>
+
+    <!-- IMAGE UPLOAD -->
+    <input id="image" type="file" accept="image/*">
+
+    <button onclick="reportProblem()">Report Problem</button>
+
+    <h2>Reported Issues</h2>
+    <input 
+  id="searchInput" 
+  type="text" 
+  placeholder="Search problems..."
+  onkeyup="searchReports()"
+/>
+      <h3>Filter Reports</h3>
+
+<button onclick="filterReports('ALL')">All</button>
+<button onclick="filterReports('PENDING')">Pending</button>
+<button onclick="filterReports('IN PROGRESS')">In Progress</button>
+<button onclick="filterReports('RESOLVED')">Resolved</button>
+    <div id="list"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
